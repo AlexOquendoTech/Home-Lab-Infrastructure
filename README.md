@@ -5,9 +5,13 @@ This repository contains hands-on infrastructure, networking, security, virtuali
 Objectives
 
 Build practical system administration skills
+
 Demonstrate networking fundamentals
+
 Implement secure remote access solutions
+
 Document technical projects professionally
+
 Develop infrastructure troubleshooting experience
 
 Labs
