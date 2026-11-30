@@ -27,10 +27,16 @@ Lab	Description
 Skills Demonstrated
 
 Windows Administration
+
 Networking
+
 Remote Access
+
 Virtualization
+
 Security Hardening
+
 Technical Documentation
+
 Troubleshooting
 
