@@ -17,8 +17,11 @@ Develop infrastructure troubleshooting experience
 Labs
 
 Lab	Description
+
 01-Tailscale-Remote-Access	Secure remote access using Tailscale and RDP
+
 02-Windows-Server-2025	Windows Server deployment
+
 03-HyperV-Lab	Hyper-V configuration and VM management
 
 Skills Demonstrated
