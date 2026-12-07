@@ -1,42 +1,44 @@
-Home Lab Infrastructure Projects
+**Home Lab Infrastructure Projects**
 
 This repository contains hands-on infrastructure, networking, security, virtualization, and remote administration projects completed as part of my professional development.
 
-Objectives
+**Objectives**
 
-Build practical system administration skills
+-Build practical system administration skills
 
-Demonstrate networking fundamentals
+-Demonstrate networking fundamentals
 
-Implement secure remote access solutions
+-Implement secure remote access solutions
 
-Document technical projects professionally
+-Document technical projects professionally
 
-Develop infrastructure troubleshooting experience
+-Develop infrastructure troubleshooting experience
 
-Labs
+**Labs**
 
 Lab	Description
 
-01-Tailscale-Remote-Access	Secure remote access using Tailscale and RDP
+-01-Tailscale-Remote-Access	Secure remote access using Tailscale and RDP
 
-02-Windows-Server-2025	Windows Server deployment
+-02-Windows-Server-2025	Windows Server deployment
 
-03-HyperV-Lab	Hyper-V configuration and VM management
+-03-HyperV-Lab	Hyper-V configuration and VM management
 
-Skills Demonstrated
+-04-Bitwarden-Credential-Management
 
-Windows Administration
+**Skills Demonstrated**
 
-Networking
+-Windows Administration
 
-Remote Access
+-Networking
 
-Virtualization
+-Remote Access
 
-Security Hardening
+-Virtualization
 
-Technical Documentation
+-Security Hardening
 
-Troubleshooting
+-Technical Documentation
+
+-Troubleshooting
 
