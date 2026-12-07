@@ -18,13 +18,13 @@ This repository contains hands-on infrastructure, networking, security, virtuali
 
 Lab	Description
 
--01-Tailscale-Remote-Access	Secure remote access using Tailscale and RDP
+1. Tailscale-Remote-Access	Secure remote access using Tailscale and RDP
 
--02-Windows-Server-2025	Windows Server deployment
+2. Windows-Server-2025	Windows Server deployment
 
--03-HyperV-Lab	Hyper-V configuration and VM management
+3. HyperV-Lab	Hyper-V configuration and VM management
 
--04-Bitwarden-Credential-Management
+4. Bitwarden-Credential-Management
 
 **Skills Demonstrated**
 
