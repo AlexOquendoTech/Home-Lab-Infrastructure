@@ -110,6 +110,24 @@ No troubleshooting was required during this stage. All installation and initial 
    
 The successful synchronization confirmed that both applications were connected to the same Bitwarden vault.
 
+**Verification Evidence**
+
+**Test:** Vault Synchronization
+
+**Objective:** Verify that a saved login is accessible through both the Bitwarden desktop application and browser extension.
+
+Test Performed: Created a fictional login in the desktop application and checked whether the same record appeared in the browser extension.
+
+**Expected Result:** The fictional account should appear in both applications.
+
+**Actual Result:** The fictional account appeared in both applications, confirming successful synchronization.
+
+**Screenshot:**
+
+![Bitwarden Synchronization Test](../Screenshots/04-Bitwarden-Synchronization-Test.png)
+
+**Conclusion:** The test confirmed that a saved credential could be accessed through both the desktop application and browser extension.
+
 **Evidence:**
 
 - 02-Bitwarden-Vault-Created.png
