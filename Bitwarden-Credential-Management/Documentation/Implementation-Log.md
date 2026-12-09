@@ -116,7 +116,7 @@ The successful synchronization confirmed that both applications were connected t
 
 - 03-Bitwarden-Browser-Extension.png
 
-- 04-Bitwarden-Desktop-Application.png
+- 04-04-Bitwarden-Synchronization-Test.png
 
 **Lessons Learned**
 During this stage, I learned how Bitwarden provides a centralized solution for securely managing account credentials across multiple applications.
