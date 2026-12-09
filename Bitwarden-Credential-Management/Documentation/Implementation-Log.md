@@ -136,7 +136,7 @@ Test Performed: Created a fictional login in the desktop application and checked
 
 - 04-Bitwarden-Synchronization-Test.png
 
-**Lessons Learned**
+**Lessons Learned:**
 During this stage, I learned how Bitwarden provides a centralized solution for securely managing account credentials across multiple applications.
 
 I gained a better understanding of how the desktop application and browser extension work together to provide access to the same encrypted vault.
@@ -145,5 +145,5 @@ Testing synchronization with a fictional account demonstrated the importance of 
 
 I also recognized the importance of securing the vault with additional protections, such as multifactor authentication and automatic vault locking, before migrating personal account information.
 
-**Status**
+**Status:**
 Completed
